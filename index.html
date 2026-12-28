@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Alpha 1.2.6 — карта мира World1</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="L"><canvas id="map"></canvas><div id="dims"><button id="d0" disabled>Обычный мир</button><button id="d1">Ад</button><select id="lvl" hidden><option value="0">Высота до Y 32</option><option value="1">Высота до Y 48</option><option value="2" selected>Высота до Y 64</option><option value="3">Высота до Y 80</option><option value="4">Высота до Y 96</option><option value="5">Высота до Y 120</option></select><span id="conv"></span></div><div id="hud">—</div></div>
+<div id="R">
+ <div id="v3"><div id="leg"></div><div id="sel" hidden></div><div id="keys">ЛКМ вращать, ПКМ двигать, колесо приблизить, WASD ходить, пробел/Shift выше и ниже, E к объекту, F весь экран</div></div>
+ <div class="bar">X<input class="n" id="ix">Y<input class="n" id="iy">Z<input class="n" id="iz"><button id="go">Перейти</button><button id="cp">Копировать</button>
+  R<input type="range" id="rad" min="16" max="64" value="40" style="width:70px"><label><input type="checkbox" id="xr" checked> рентген</label><button id="top">Сверху</button></div>
+ <div class="bar"><select id="cat"></select><input id="q" placeholder="Поиск по названию / тексту таблички"><select id="srt"><option value="d">ближе к центру</option><option value="n">по количеству</option></select></div>
+ <div id="list"></div><div id="note"></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="data/world.js"></script>
+<script src="data/height.js"></script>
+<script src="data/blocks.js"></script>
+<script src="data/nether.js"></script>
+<script src="js/app.js"></script></body></html>
